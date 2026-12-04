@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T18:46:41.818Z",
+  "updatedAt": "2026-12-04T09:50:11.698Z",
   "projects": [
     {
       "label": "라이브모아 메인",
@@ -9,7 +9,7 @@
       "percent": null,
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-03T18:46:38.885Z"
+      "checkedAt": "2026-12-04T09:50:08.310Z"
     },
     {
       "label": "라이브모아 서브2",
@@ -19,7 +19,7 @@
       "percent": null,
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-03T18:46:39.648Z"
+      "checkedAt": "2026-12-04T09:50:09.099Z"
     },
     {
       "label": "라이브모아 서브3",
@@ -29,7 +29,7 @@
       "percent": null,
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-03T18:46:40.105Z"
+      "checkedAt": "2026-12-04T09:50:09.591Z"
     },
     {
       "label": "라이브모아 서브4",
@@ -39,7 +39,7 @@
       "percent": null,
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-03T18:46:40.561Z"
+      "checkedAt": "2026-12-04T09:50:09.967Z"
     },
     {
       "label": "정치탈탈",
@@ -49,7 +49,7 @@
       "percent": null,
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-03T18:46:40.945Z"
+      "checkedAt": "2026-12-04T09:50:10.478Z"
     },
     {
       "label": "미분류(카홀릭/코코요 후보)",
@@ -59,7 +59,7 @@
       "percent": null,
       "status": "ok",
       "error": null,
-      "checkedAt": "2026-12-03T18:46:41.461Z"
+      "checkedAt": "2026-12-04T09:50:11.097Z"
     }
   ]
 }
